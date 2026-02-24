@@ -1,0 +1,9 @@
+langchain-openai
+langchain-core
+langchain
+langgraph
+langgraph-supervisor
+python-dotenv
+pydantic
+jupyterlab
+ipykernel
